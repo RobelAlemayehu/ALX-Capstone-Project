@@ -32,11 +32,9 @@ db.sqlite3-journal
 /staticfiles
 
 # Environment variables
-.env
 .venv
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -47,3 +45,5 @@ db.sqlite3-journal
 Thumbs.db
 
 
+config.bat
+node_modules
